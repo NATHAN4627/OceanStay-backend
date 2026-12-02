@@ -95,6 +95,7 @@ class RoomService {
               roomType: input.roomType,
               roomMaxGuests: input.roomMaxGuests,
               roomPrice: input.roomPrice,
+              roomStatus: input.roomStatus,
             },
           },
           { new: true },

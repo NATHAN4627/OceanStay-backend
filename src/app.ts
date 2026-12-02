@@ -15,6 +15,7 @@ app.use(express.json());
 app.use(morgan(MORGAN_FORMAT)); //shows url info in console
 
 // 2.Routers
+app.use("/uploads", express.static(path.resolve("uploads")));
 app.use("/", router);
 
 export default app;

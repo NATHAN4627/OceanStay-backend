@@ -34,4 +34,5 @@ export interface RoomUpdateInput {
   roomType?: RoomType;
   roomMaxGuests?: number;
   roomPrice?: number;
+  roomStatus?: RoomStatus;
 }
