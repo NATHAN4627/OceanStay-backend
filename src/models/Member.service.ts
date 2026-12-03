@@ -71,7 +71,7 @@ class MemberService {
   public async updateMember(input: MemberUpdateInput): Promise<Member> {
     const { currentPassword, newPassword } = input;
     const filter = { _id: input._id, memberStatus: MemberStatus.ACTIVE };
-    let passwordHash: string | undefined;
+    let passwordHash;
 
     if (
       (input.memberNick !== undefined &&
